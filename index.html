@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+    <div class="form-container">
+      <form novalidate action="/confirmation.html" id="form">
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            autocomplete="email"
+            required
+          />
+          <span class="error" id="email-error" aria-live="polite"></span>
+        </div>
+        <div class="form-field">
+          <label for="country">Country</label>
+          <input
+            type="text"
+            name="country"
+            id="country"
+            autocomplete="country-name"
+            minlength="4"
+            required
+          />
+          <span class="error" id="country-error" aria-live="polite"></span>
+        </div>
+        <div class="form-field">
+          <label for="postal-code">Postal Code</label>
+          <input
+            type="text"
+            name="postal-code"
+            id="postal-code"
+            inputmode="numeric"
+            autocomplete="postal-code"
+            minlength="5"
+            required
+          />
+          <span class="error" id="postal-code-error" aria-live="polite"></span>
+        </div>
+        <div class="form-field">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            autocomplete="new-password"
+            required
+            minlength="4"
+          />
+          <span class="error" id="password-error" aria-live="polite"></span>
+        </div>
+        <div class="form-field">
+          <label for="pw-confirmation">Password Confirmation</label>
+          <input
+            type="text"
+            name="pw-confirmation"
+            id="pw-confirmation"
+            autocomplete="new-password"
+            required
+            minlength="4"
+          />
+          <span
+            class="error"
+            id="pw-confirmation-error"
+            aria-live="polite"
+          ></span>
+        </div>
+        <button class="form-btn-submit" type="submit">Submit</button>
+      </form>
+    </div>
+  </body>
+</html>

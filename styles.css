@@ -1,0 +1,81 @@
+:root {
+  --main-cta: #5d30df;
+  --secondary-text: #fff;
+  --border: #ebebeb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+.form-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+}
+
+#form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  padding: 20px 40px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  height: 500px;
+  width: 300px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+input {
+  height: 30px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  padding: 1px 10px;
+}
+
+input:focus {
+  background-color: #f6f1ff;
+  outline: 1.5px solid #8778c8;
+}
+
+input.touched:invalid {
+  background-color: #fff2f2;
+  outline: 1.5px solid #b06e7c;
+}
+
+.form-btn-submit {
+  background-color: var(--main-cta);
+  border: none;
+  border-radius: 8px;
+  width: 100px;
+  height: auto;
+  padding: 5px 10px;
+  color: var(--secondary-text);
+}
+
+.confirmation-message {
+  font-size: 75px;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.error {
+  width: 100%;
+  padding: 0;
+  font-size: 80%;
+  color: #ca495c;
+}
